@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 
@@ -5,9 +6,16 @@
     <title>Task App</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        .task-form-row {
-            display: flex;
-        }
+            .task-form-row {
+                max-width: 625px;
+                margin: 0 auto;
+            }
+
+            @media (max-width: 625px) {
+                .task-form-row {
+                    display: flex;
+                }
+            }
     </style>
 </head>
 
